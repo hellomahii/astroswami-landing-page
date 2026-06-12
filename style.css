@@ -1,0 +1,1843 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html, body{
+    max-width:100px;
+    overflow-x:hidden;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#000;
+    color:white;
+    padding-top:90px;
+}
+
+/* Navbar */
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+/* Logo */
+.logo {
+    font-size: 2rem;
+    color: #d4af37;
+}
+
+/* Right menu */
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #450099;
+}
+
+/* Hero */
+
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero-content h2{
+    font-size:4rem;
+    margin-bottom:20px;
+    background:linear-gradient(to right,#d4af37,#fff6cc);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    text-shadow:0 0 20px rgba(212,175,55,0.3);
+}
+
+.hero-content p{
+    max-width:700px;
+    margin:auto;
+    line-height:1.8;
+    color:#cfcfcf;
+}
+
+.hero-btn{
+    margin-top:30px;
+    padding:15px 40px;
+    border:none;
+    border-radius:40px;
+    background:#2a005e;
+    color:white;
+    font-size:1rem;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.hero-btn:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 20px #f3f9ba;
+}
+
+/* Zodiac */
+
+.zodiac-section{
+    padding:100px 8%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:3rem;
+    margin-bottom:50px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+section {
+    scroll-margin-top: 80px;
+}
+
+.zodiac-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.1);
+    padding:50px 20px;
+    text-align:center;
+    border-radius:20px;
+    backdrop-filter:blur(10px);
+    transition:0.4s ease;
+    font-size:1.5rem;
+    cursor:pointer;
+}
+
+.card:hover{
+    transform:translateY(-12px) scale(1.03);
+    box-shadow:
+        0 0 20px rgba(212,175,55,0.4),
+        0 0 40px rgba(212,175,55,0.2);
+}
+
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px rgba(227, 241, 184, 0.478);
+}
+
+/* Stars */
+
+.stars{
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:url('https://www.transparenttextures.com/patterns/stardust.png');
+    z-index:-1;
+    opacity:0.4;
+}
+
+/* Responsive */
+
+.nav-links {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    list-style: none;
+    align-items: center;
+}
+
+.nav-links li {
+    width: auto;
+}
+
+@media(max-width:768px){
+
+    .hero-content h2{
+        font-size:2.5rem;
+    }
+
+    .nav-links{
+        gap:15px;
+        font-size:0.9rem;
+    }
+
+}
+
+.stars{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    z-index:-1;
+    background:
+        radial-gradient(white 1px, transparent 1px),
+        radial-gradient(white 1px, transparent 1px);
+    background-size:50px 50px,100px 100px;
+    background-position:0 0,25px 25px;
+    animation:moveStars 20s linear infinite;
+    opacity:0.3;
+}
+
+@keyframes moveStars{
+    from{
+        transform:translateY(0);
+    }
+
+    to{
+        transform:translateY(-100px);
+    }
+}
+
+/* Planets */
+
+.planet{
+    position:fixed;
+    border-radius:50%;
+    filter:blur(1px);
+    z-index:-1;
+    animation:float 6s ease-in-out infinite;
+}
+
+/* Planet 1 */
+
+.planet1{
+    width:180px;
+    height:180px;
+    background:radial-gradient(circle,#d4af37,#8b6b15);
+    top:10%;
+    left:-60px;
+    box-shadow:0 0 50px rgba(212,175,55,0.4);
+}
+
+/* Planet 2 */
+
+.planet2{
+    width:120px;
+    height:120px;
+    background:radial-gradient(circle,#5eead4,#0f766e);
+    top:60%;
+    right:-40px;
+    animation-delay:2s;
+    box-shadow:0 0 40px rgba(94,234,212,0.4);
+}
+
+/* Planet 3 */
+
+.planet3{
+    width:80px;
+    height:80px;
+    background:radial-gradient(circle,#c084fc,#6b21a8);
+    bottom:10%;
+    left:20%;
+    animation-delay:4s;
+    box-shadow:0 0 30px rgba(192,132,252,0.4);
+}
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-20px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+
+}
+
+/* Cursor Glow */
+
+.cursor-glow {
+    position: fixed;
+    width: 180px;
+    height: 180px;
+
+    background: radial-gradient(
+        circle,
+        rgba(212, 175, 55, 0.25),
+        transparent 70%
+    );
+
+    border-radius: 50%;
+    pointer-events: none;
+
+    transform: translate(-50%, -50%);
+    z-index: 999;
+
+    mix-blend-mode: screen;
+
+    transition: transform 0.08s ease-out;
+}
+
+
+@media (max-width: 768px) {
+    .cursor-glow {
+        width: 100px;
+        height: 100px;
+        opacity: 0.6;
+    }
+}
+
+cursor-glow {
+    transition: transform 0.05s linear;
+}
+
+.hidden{
+    opacity:0;
+    transform:translateY(60px);
+    transition:all 1s ease;
+}
+
+.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+
+/* Active Scroll Navbar */
+
+
+/* Typing Animation */
+
+.typing-text::after{
+    content:"|";
+    animation:blink 0.7s infinite;
+}
+
+@keyframes blink{
+
+    50%{
+        opacity:0;
+    }
+
+}
+/* Zodiac Wheel */
+
+.wheel-section{
+    padding:120px 8%;
+    text-align:center;
+}
+
+.zodiac-wheel{
+    width:400px;
+    height:400px;
+
+    margin:80px auto;
+
+    border-radius:50%;
+    border:2px solid rgba(212,175,55,0.3);
+
+    position:relative;
+
+    animation:rotateWheel 20s linear infinite;
+
+    box-shadow:
+    0 0 40px rgba(212,175,55,0.2),
+    inset 0 0 30px rgba(212,175,55,0.1);
+}
+
+/* Center Glow */
+
+.zodiac-wheel::before{
+    content:"✦";
+
+    position:absolute;
+
+    top:50%;
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    width:110px;
+    height:110px;
+
+    border-radius:50%;
+
+    background:rgba(212,175,55,0.08);
+
+    border:1px solid rgba(212,175,55,0.2);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:3rem;
+
+    color:#d4af37;
+}
+
+/* Zodiac Symbols */
+
+.zodiac-wheel span{
+    position:absolute;
+
+    top:50%;
+    left:50%;
+
+    width:40px;
+    height:40px;
+
+    margin:-20px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:2rem;
+    font-weight:600;
+
+    color:#d4af37;
+
+    text-shadow:
+    0 0 10px rgba(212,175,55,0.7);
+}
+
+/* Proper Circular Placement */
+
+.zodiac-wheel span:nth-child(1){
+    transform:rotate(0deg) translateY(-170px);
+}
+
+.zodiac-wheel span:nth-child(2){
+    transform:rotate(30deg) translateY(-170px);
+}
+
+.zodiac-wheel span:nth-child(3){
+    transform:rotate(60deg) translateY(-170px);
+}
+
+.zodiac-wheel span:nth-child(4){
+    transform:rotate(90deg) translateY(-170px);
+}
+
+.zodiac-wheel span:nth-child(5){
+    transform:rotate(120deg) translateY(-170px);
+}
+
+.zodiac-wheel span:nth-child(6){
+    transform:rotate(150deg) translateY(-170px);
+}
+
+.zodiac-wheel span:nth-child(7){
+    transform:rotate(180deg) translateY(-170px);
+}
+
+.zodiac-wheel span:nth-child(8){
+    transform:rotate(210deg) translateY(-170px);
+}
+
+.zodiac-wheel span:nth-child(9){
+    transform:rotate(240deg) translateY(-170px);
+}
+
+.zodiac-wheel span:nth-child(10){
+    transform:rotate(270deg) translateY(-170px);
+}
+
+.zodiac-wheel span:nth-child(11){
+    transform:rotate(300deg) translateY(-170px);
+}
+
+.zodiac-wheel span:nth-child(12){
+    transform:rotate(330deg) translateY(-170px);
+}
+
+/* Rotation Animation */
+
+@keyframes rotateWheel{
+
+    from{
+        transform:rotate(0deg);
+    }
+
+    to{
+        transform:rotate(360deg);
+    }
+
+}
+
+/* Horoscope Section */
+
+.horoscope-section{
+    padding:120px 8%;
+    text-align:center;
+}
+
+/* Box */
+
+.horoscope-box{
+
+    max-width:700px;
+
+    margin:60px auto;
+
+    padding:50px;
+
+    border-radius:30px;
+
+    background:
+    rgba(255,255,255,0.04);
+
+    border:
+    1px solid rgba(212,175,55,0.2);
+
+    backdrop-filter:blur(15px);
+
+    box-shadow:
+    0 0 30px rgba(212,175,55,0.08);
+}
+
+/* Select */
+
+#zodiac-select{
+
+    width:100%;
+
+    padding:18px;
+
+    border-radius:15px;
+
+    border:none;
+
+    outline:none;
+
+    background:#0d071a;
+
+    color:#d4af37;
+
+    font-size:1rem;
+
+    margin-bottom:25px;
+}
+
+/* Button */
+
+#generate-btn{
+
+    padding:15px 40px;
+
+    border:none;
+
+    border-radius:40px;
+
+    background:#d4af37;
+
+    color:#111;
+
+    font-size:1rem;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:0.3s ease;
+}
+
+#generate-btn:hover{
+
+    transform:scale(1.05);
+
+    box-shadow:
+    0 0 25px rgba(212,175,55,0.5);
+}
+
+/* Result */
+
+#horoscope-result{
+
+    margin-top:35px;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    background:
+    rgba(212,175,55,0.05);
+
+    border:
+    1px solid rgba(212,175,55,0.1);
+
+    line-height:1.8;
+
+    color:#f8f2d0;
+
+    min-height:120px;
+}
+
+/* Footer */
+
+.footer{
+
+    padding:80px 8% 40px;
+
+    margin-top:100px;
+
+    border-top:
+    1px solid rgba(212,175,55,0.1);
+
+    background:
+    linear-gradient(
+    to top,
+    rgba(212,175,55,0.05),
+    transparent);
+
+    text-align:center;
+}
+
+/* Content */
+
+.footer-content h2{
+
+    font-size:2.5rem;
+
+    color:#d4af37;
+
+    margin-bottom:20px;
+
+    text-shadow:
+    0 0 15px rgba(212,175,55,0.5);
+}
+
+.footer-content p{
+
+    max-width:600px;
+
+    margin:0 auto;
+
+    line-height:1.8;
+
+    color:#d8d2b0;
+}
+
+/* Links */
+
+.footer-links{
+
+    margin-top:35px;
+
+    display:flex;
+    justify-content:center;
+    gap:30px;
+
+    flex-wrap:wrap;
+}
+
+.footer-links a{
+
+    color:#f5e6a9;
+
+    text-decoration:none;
+
+    transition:0.3s ease;
+}
+
+.footer-links a:hover{
+
+    color:#fff;
+
+    text-shadow:
+    0 0 10px rgba(212,175,55,0.8);
+}
+
+/* Social Symbols */
+
+.socials{
+
+    margin-top:35px;
+
+    display:flex;
+    justify-content:center;
+    gap:25px;
+}
+
+.socials span{
+
+    font-size:2rem;
+
+    color:#d4af37;
+
+    transition:0.3s ease;
+
+    cursor:pointer;
+}
+
+.socials span:hover{
+
+    transform:translateY(-5px);
+
+    text-shadow:
+    0 0 20px rgba(212,175,55,0.8);
+}
+
+/* Copyright */
+
+.copyright{
+
+    margin-top:40px;
+
+    font-size:0.9rem;
+
+    opacity:0.7;
+}
+
+/* Lal Kitab Section */
+
+.lalkitab-section{
+
+    padding:120px 8%;
+
+    text-align:center;
+}
+
+/* Description */
+
+.lal-desc{
+
+    max-width:750px;
+
+    margin:20px auto 60px;
+
+    color:#d8d2b0;
+
+    line-height:1.8;
+}
+
+/* Container */
+
+.remedy-container{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:35px;
+}
+
+/* Cards */
+
+.remedy-card{
+
+    padding:40px 30px;
+
+    border-radius:25px;
+
+    background:
+    rgba(255,255,255,0.04);
+
+    border:
+    1px solid rgba(212,175,55,0.15);
+
+    backdrop-filter:blur(15px);
+
+    transition:0.4s ease;
+
+    box-shadow:
+    0 0 20px rgba(212,175,55,0.08);
+}
+
+/* Hover */
+
+.remedy-card:hover{
+
+    transform:
+    translateY(-10px);
+
+    box-shadow:
+    0 0 30px rgba(212,175,55,0.2);
+}
+
+/* Title */
+
+.remedy-card h3{
+
+    font-size:1.5rem;
+
+    color:#d4af37;
+
+    margin-bottom:20px;
+
+    text-shadow:
+    0 0 10px rgba(212,175,55,0.4);
+}
+
+/* Text */
+
+.remedy-card p{
+
+    line-height:1.8;
+
+    color:#e8dfb0;
+}
+
+/* Consultation Section */
+
+.consult-section{
+
+    padding:120px 8%;
+
+    text-align:center;
+}
+
+/* Description */
+
+.consult-desc{
+
+    max-width:700px;
+
+    margin:20px auto 60px;
+
+    line-height:1.8;
+
+    color:#d8d2b0;
+}
+
+/* Form */
+
+.consult-form{
+
+    max-width:700px;
+
+    margin:auto;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:25px;
+}
+
+/* Inputs */
+
+.consult-form input,
+.consult-form textarea{
+
+    padding:18px 22px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:18px;
+
+    background:
+    rgba(255,255,255,0.05);
+
+    border:
+    1px solid rgba(212,175,55,0.15);
+
+    color:#f8f2d0;
+
+    font-size:1rem;
+
+    backdrop-filter:blur(10px);
+}
+
+/* Textarea */
+
+.consult-form textarea{
+
+    min-height:180px;
+
+    resize:none;
+}
+
+/* Button */
+
+.consult-form button{
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:40px;
+
+    background:#d4af37;
+
+    color:#111;
+
+    font-size:1rem;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:0.3s ease;
+}
+
+/* Hover */
+
+.consult-form button:hover{
+
+    transform:scale(1.03);
+
+    box-shadow:
+    0 0 25px rgba(212,175,55,0.4);
+}
+
+/* Testimonials */
+
+.testimonials-section{
+
+    padding:120px 8%;
+
+    text-align:center;
+}
+
+/* Container */
+
+.testimonial-container{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:35px;
+
+    margin-top:70px;
+}
+
+/* Card */
+
+.testimonial-card{
+
+    padding:40px 30px;
+
+    border-radius:25px;
+
+    background:
+    rgba(255,255,255,0.04);
+
+    border:
+    1px solid rgba(212,175,55,0.15);
+
+    backdrop-filter:blur(15px);
+
+    transition:0.4s ease;
+
+    box-shadow:
+    0 0 20px rgba(212,175,55,0.08);
+}
+
+/* Hover */
+
+.testimonial-card:hover{
+
+    transform:
+    translateY(-10px);
+
+    box-shadow:
+    0 0 30px rgba(212,175,55,0.2);
+}
+
+/* Text */
+
+.testimonial-card p{
+
+    line-height:1.9;
+
+    color:#f5e6a9;
+
+    font-style:italic;
+
+    margin-bottom:25px;
+}
+
+/* Name */
+
+.testimonial-card h3{
+
+    color:#d4af37;
+
+    font-size:1.1rem;
+}
+
+/* WhatsApp Floating Button */
+
+.whatsapp-btn {
+
+    position: fixed;
+
+    bottom: 30px;
+    right: 30px;
+
+    width: 65px;
+    height: 65px;
+
+    border-radius: 50%;
+
+    background: linear-gradient(
+        135deg,
+        #d4af37,
+        #f5e6a9
+    );
+
+    color: #111;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 2rem;
+
+    text-decoration: none;
+
+    z-index: 900; /* 🔥 FIXED (lower than chatbot/navbar) */
+
+    box-shadow: 0 0 25px rgba(212,175,55,0.5);
+
+    transition: 0.3s ease;
+
+    animation: pulse 2s infinite;
+}
+
+@media (max-width: 768px) {
+
+    .whatsapp-btn {
+        width: 55px;
+        height: 55px;
+        font-size: 1.6rem;
+
+        bottom: 15px;
+        right: 15px;
+    }
+}
+
+.whatsapp-btn {
+    left: 20px;
+    right: auto;
+}
+
+.chatbot-toggle {
+    right: 20px;
+}
+
+/* Pulse Animation */
+
+@keyframes pulse{
+
+    0%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.08);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+
+}
+
+/* Chatbot Toggle */
+
+.chatbot-toggle{
+
+    position:fixed;
+
+    bottom:110px;
+    right:30px;
+
+    width:65px;
+    height:65px;
+
+    border-radius:50%;
+
+    background:
+    linear-gradient(
+    135deg,
+    #d4af37,
+    #fff2b2);
+
+    color:#111;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:2rem;
+
+    cursor:pointer;
+
+    z-index:1000;
+
+    box-shadow:
+    0 0 25px rgba(212,175,55,0.5);
+
+    transition:0.3s ease;
+}
+
+.chatbot-toggle:hover{
+
+    transform:scale(1.1);
+}
+
+/* Chatbot Box */
+.chatbot {
+    position: fixed;
+
+    bottom: 190px;
+    right: 30px;
+
+    width: 340px;
+    height: 500px;
+
+    background: rgba(10,10,20,0.95);
+
+    border: 1px solid rgba(212,175,55,0.2);
+    border-radius: 25px;
+
+    overflow: hidden;
+
+    backdrop-filter: blur(15px);
+
+    display: none;
+    flex-direction: column;
+
+    z-index: 1100; /* 🔥 FIXED (higher than navbar) */
+
+    box-shadow: 0 0 40px rgba(212,175,55,0.15);
+}
+
+/* Header */
+
+.chat-header{
+
+    padding:20px;
+
+    background:
+    rgba(212,175,55,0.1);
+
+    color:#d4af37;
+
+    font-size:1.2rem;
+
+    font-weight:600;
+
+    text-align:center;
+
+    border-bottom:
+    1px solid rgba(212,175,55,0.15);
+}
+
+/* Body */
+
+.chat-body{
+
+    flex:1;
+
+    padding:20px;
+
+    overflow-y:auto;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+}
+
+/* Messages */
+
+.bot-message,
+.user-message{
+
+    padding:14px 18px;
+
+    border-radius:18px;
+
+    max-width:80%;
+
+    line-height:1.6;
+}
+
+/* Bot */
+
+.bot-message{
+
+    background:
+    rgba(212,175,55,0.1);
+
+    color:#f5e6a9;
+
+    align-self:flex-start;
+}
+
+/* User */
+
+.user-message{
+
+    background:
+    #d4af37;
+
+    color:#111;
+
+    align-self:flex-end;
+}
+
+/* Input Area */
+
+.chat-input-area{
+
+    display:flex;
+
+    border-top:
+    1px solid rgba(212,175,55,0.1);
+}
+
+/* Input */
+
+#chat-input{
+
+    flex:1;
+
+    padding:16px;
+
+    border:none;
+
+    outline:none;
+
+    background:transparent;
+
+    color:white;
+}
+
+/* Button */
+
+#send-btn{
+
+    padding:0 20px;
+
+    border:none;
+
+    background:#d4af37;
+
+    color:#111;
+
+    cursor:pointer;
+
+    font-weight:600;
+}
+
+/* Login Section */
+
+.login-section{
+
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:20px;
+}
+
+/* Login Box */
+
+.login-box{
+
+    width:100%;
+    max-width:450px;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+    padding:50px;
+
+    border-radius:30px;
+
+    background:
+    rgba(255,255,255,0.05);
+
+    border:
+    1px solid rgba(212,175,55,0.15);
+
+    backdrop-filter:blur(20px);
+
+    box-shadow:
+    0 0 40px rgba(212,175,55,0.12);
+
+    text-align:center;
+
+    
+}
+
+/* Heading */
+
+.login-box h2{
+
+    font-size:2.3rem;
+
+    color:#d4af37;
+
+    margin-bottom:15px;
+
+    text-shadow:
+    0 0 15px rgba(212,175,55,0.5);
+}
+
+/* Subtitle */
+
+.login-box p{
+
+    color:#e8dfb0;
+
+    margin-bottom:35px;
+}
+
+/* Form */
+
+.login-form{
+
+    width:100%;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:22px;
+
+    margin-top:35px;
+}
+
+/* Inputs */
+
+.login-form input{
+
+    width:100%;
+
+    padding:18px 22px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:18px;
+
+    background:
+    rgba(255,255,255,0.05);
+
+    border:
+    1px solid rgba(212,175,55,0.15);
+
+    color:#fff;
+
+    font-size:1rem;
+
+    backdrop-filter:blur(10px);
+
+    transition:0.3s ease;
+
+    box-sizing:border-box;
+}
+
+/* Input Focus */
+
+.login-form input:focus{
+
+    border:
+    1px solid #d4af37;
+
+    box-shadow:
+    0 0 15px rgba(212,175,55,0.2);
+}
+
+/* Button */
+
+.login-form button{
+
+    width:100%;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:
+    linear-gradient(
+    135deg,
+    #d4af37,
+    #fff2b2);
+
+    color:#111;
+
+    font-size:1rem;
+
+    font-weight:700;
+
+    letter-spacing:1px;
+
+    cursor:pointer;
+
+    transition:0.4s ease;
+
+    margin-top:10px;
+
+    box-shadow:
+    0 0 20px rgba(212,175,55,0.25);
+}
+
+/* Hover */
+
+.login-form button:hover{
+
+    transform:
+    translateY(-3px);
+
+    box-shadow:
+    0 0 35px rgba(212,175,55,0.5);
+}
+
+/* Links */
+
+.login-links{
+
+    margin-top:25px;
+
+    display:flex;
+
+    gap:15px;
+}
+
+/* Link Buttons */
+
+.login-links a{
+
+    flex:1;
+
+    padding:14px;
+
+    border-radius:18px;
+
+    text-align:center;
+
+    background:
+    rgba(255,255,255,0.05);
+
+    border:
+    1px solid rgba(212,175,55,0.15);
+
+    color:#f5e6a9;
+
+    text-decoration:none;
+
+    transition:0.3s ease;
+}
+
+/* Hover */
+
+.login-links a:hover{
+
+    background:
+    rgba(212,175,55,0.1);
+
+    transform:
+    translateY(-3px);
+
+    box-shadow:
+    0 0 20px rgba(212,175,55,0.15);
+}
+
+.login-btn{
+
+    padding:10px 22px;
+
+    border-radius:30px;
+
+    background:
+    linear-gradient(
+    135deg,
+    #d4af37,
+    #fff2b2);
+
+    color:#111 !important;
+
+    font-weight:600;
+
+    transition:0.3s ease;
+}
+
+/* Hover */
+
+.login-btn:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:
+    0 0 20px rgba(212,175,55,0.5);
+}
+
+/* Create Account Button */
+
+.login-links button{
+
+    flex:1;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:18px;
+
+    background:
+    rgba(255,255,255,0.05);
+
+    border:
+    1px solid rgba(212,175,55,0.15);
+
+    color:#f5e6a9;
+
+    cursor:pointer;
+
+    transition:0.3s ease;
+}
+
+.login-links button:hover{
+
+    background:
+    rgba(212,175,55,0.1);
+
+    transform:
+    translateY(-3px);
+}
+
+.mentor-section {
+    width: 100%;
+    padding: 90px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.mentor-card {
+    width: 100%;
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 35px;
+    border-radius: 22px;
+    text-align: center;
+    color: white;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 0 30px rgba(138, 43, 226, 0.25);
+}
+
+/* ✨ Hover glow */
+.mentor-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 50px rgba(138, 43, 226, 0.5);
+}
+
+/* 🌙 Text styling */
+.mentor-title {
+    font-size: 30px;
+    color: #c084fc;
+    margin-bottom: 10px;
+}
+
+.mentor-name {
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.mentor-role {
+    font-size: 14px;
+    opacity: 0.8;
+    margin-bottom: 15px;
+}
+
+.mentor-desc {
+    font-size: 15px;
+    line-height: 1.6;
+    opacity: 0.9;
+}
+
+.mentor-note {
+    margin-top: 15px;
+    font-style: italic;
+    color: #a78bfa;
+}
+
+/* 🌟 Smooth reveal animation (works with your JS) */
+.hidden {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s ease;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+#reading-message {
+    margin-top: 12px;
+    font-size: 14px;
+    color: #c084fc;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: 0.4s ease;
+}
+
+.consultation-section {
+    padding: 90px 20px;
+    text-align: center;
+    color: white;
+}
+
+.consultation-section h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+    color: #c084fc;
+}
+
+/* 🌌 Inputs */
+.consultation-section input,
+
+.consultation-section select {
+    background-image: url("data:image/svg+xml,%3Csvg fill='white' height='20' viewBox='0 0 24 24' width='20' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M7 10l5 5 5-5z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 16px;
+
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+
+    color: white;
+    padding: 12px 15px;
+    width: 280px;
+
+    outline: none;
+    cursor: pointer;
+
+    backdrop-filter: blur(10px);
+}
+
+/* dropdown options */
+.consultation-section select option {
+    background: #1a1a2e;
+    color: white;
+}
+
+/* ✨ Input focus glow */
+.consultation-section input:focus,
+.consultation-section select:focus {
+    border: 1px solid #a855f7;
+    box-shadow: 0 0 15px rgba(168, 85, 247, 0.4);
+}
+
+/* 🔮 Button */
+#book-btn {
+    margin-top: 15px;
+    padding: 12px 25px;
+
+    background: linear-gradient(135deg, #7c3aed, #c084fc);
+    color: white;
+
+    border: none;
+    border-radius: 25px;
+
+    cursor: pointer;
+    font-weight: bold;
+
+    transition: 0.3s ease;
+    box-shadow: 0 0 15px rgba(124, 58, 237, 0.4);
+}
+
+/* 🌟 Hover effect */
+#book-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 25px rgba(124, 58, 237, 0.6);
+}
+
+/* 💫 Message */
+#booking-message {
+    margin-top: 15px;
+    color: #c084fc;
+    font-size: 14px;
+    opacity: 0;
+    transition: 0.4s ease;
+}
+
+#booking-popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.8);
+
+    background: rgba(0, 0, 0, 0.8);
+    color: #c084fc;
+    padding: 20px 30px;
+    border-radius: 15px;
+
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 1px;
+
+    opacity: 0;
+    pointer-events: none;
+
+    transition: all 0.4s ease;
+    box-shadow: 0 0 25px rgba(168, 85, 247, 0.5);
+    z-index: 9999;
+}
+
+#booking-popup.show {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+}
+
+@media (max-width: 768px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    section {
+        padding: 60px 15px;
+    }
+}
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        width: 100%;
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    .nav-links li {
+        width: 100%;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 10px;
+    }
+}
+@media (max-width: 768px) {
+
+    .hero-content {
+        text-align: center;
+        padding: 20px;
+    }
+
+    .typing-text {
+        font-size: 20px;
+        line-height: 1.4;
+    }
+
+    .hero-btn {
+        width: 100%;
+        max-width: 250px;
+    }
+}
+@media (max-width: 768px) {
+
+    .horoscope-box {
+        width: 100%;
+    }
+
+    #zodiac-select {
+        width: 100%;
+    }
+
+    #generate-btn {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    #horoscope-result {
+        font-size: 14px;
+    }
+}
+@media (max-width: 768px) {
+
+    .consultation-section input,
+    .consultation-section select {
+        width: 100%;
+    }
+
+    #book-btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .chatbot {
+        width: 90%;
+        right: 5%;
+        bottom: 10px;
+    }
+
+    .chatbot-toggle {
+        bottom: 15px;
+        right: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    #profile-icon {
+        top: 10px;
+        right: 10px;
+        font-size: 18px;
+        padding: 6px;
+    }
+}
+
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+

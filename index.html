@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AstroSwami</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="cursor-glow"></div>
+
+  <!-- Stars Background -->
+  <div class="stars"></div>
+  <div class="planet planet1"></div>
+<div class="planet planet2"></div>
+<div class="planet planet3"></div>
+
+  <!-- Navbar -->
+  <header>
+
+    <nav class="navbar">
+
+        <h1 class="logo">
+             AstroSwami 
+        </h1>
+
+        <ul class="nav-links">
+            
+
+            <li><a href="#home">Home</a></li>
+
+            <li><a href="#horoscope">Horoscope</a></li>
+
+            <li><a href="#contact">Contact</a></li>
+
+
+
+        </ul>
+
+    </nav>
+
+</header>
+
+<section class="mentor-section hidden">
+    <div class="mentor-card hidden">
+        <h2 class="mentor-title hidden">Our Guide</h2>
+
+        <h3 class="mentor-name hidden">SUNIL SWAMI</h3>
+
+        <p class="mentor-role hidden">
+            Astrological Guide & Mentor of AstroSwami
+        </p>
+
+        <p class="mentor-desc hidden">
+            An experienced astrologer skilled in kundli analysis using birth date and time, 
+            offering trusted Lal Kitab remedies to guide life decisions and challenges.
+
+        <p class="mentor-note hidden">
+            “Guided with wisdom, built with cosmic vision ✨”
+        </p>
+    </div>
+</section>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+
+    <div id="reading-message"></div>
+
+    <div class="hero-content hidden">
+
+      <h2 class="typing-text"></h2>
+      <p>
+        Explore horoscope readings, tarot guidance,
+        kundli insights, and the mysteries of the universe.
+      </p>
+
+      <button class="hero-btn">
+        Get Your Reading
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- Zodiac Cards -->
+  <section class="zodiac-section hidden">
+
+    <h2 class="section-title">Zodiac Signs</h2>
+
+    <div class="zodiac-container">
+
+      <div class="card">♈ Aries</div>
+      <div class="card">♉ Taurus</div>
+      <div class="card">♊ Gemini</div>
+      <div class="card">♋ Cancer</div>
+      <div class="card">♌ Leo</div>
+      <div class="card">♍ Virgo</div>
+
+    </div>
+
+  </section>
+
+  <div class="zodiac-wheel">
+
+    <span>♈︎</span>
+    <span>♉︎</span>
+    <span>♊︎</span>
+    <span>♋︎</span>
+    <span>♌︎</span>
+    <span>♍︎</span>
+    <span>♎︎</span>
+    <span>♏︎</span>
+    <span>♐︎</span>
+    <span>♑︎</span>
+    <span>♒︎</span>
+    <span>♓︎</span>
+
+</div>
+
+<section class="lalkitab-section">
+
+    <h2 class="section-title">
+        Lal Kitab Remedies
+    </h2>
+
+    <p class="lal-desc">
+        Ancient astrological remedies to balance planetary energies
+        and attract peace, prosperity, and protection.
+    </p>
+
+    <div class="remedy-container">
+
+        <!-- Remedy Card -->
+
+        <div class="remedy-card">
+
+            <h3>Sun Remedy</h3>
+
+            <p>
+                Offer water to the rising sun every morning
+                to strengthen confidence and leadership.
+            </p>
+
+        </div>
+
+        <!-- Remedy Card -->
+
+        <div class="remedy-card">
+
+            <h3>Moon Remedy</h3>
+
+            <p>
+                Drink water in a silver glass to calm emotions
+                and improve mental peace.
+            </p>
+
+        </div>
+
+        <!-- Remedy Card -->
+
+        <div class="remedy-card">
+
+            <h3>Saturn Remedy</h3>
+
+            <p>
+                Donate black sesame seeds on Saturdays
+                to reduce obstacles and negativity.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="horoscope-section" id="horoscope">
+
+    <h2 class="section-title">
+        Daily Horoscope
+    </h2>
+
+    <div class="horoscope-box">
+
+        <select id="zodiac-select">
+
+            <option value="">Choose Your Zodiac</option>
+
+            <option>Aries</option>
+            <option>Taurus</option>
+            <option>Gemini</option>
+            <option>Cancer</option>
+            <option>Leo</option>
+            <option>Virgo</option>
+            <option>Libra</option>
+            <option>Scorpio</option>
+            <option>Sagittarius</option>
+            <option>Capricorn</option>
+            <option>Aquarius</option>
+            <option>Pisces</option>
+
+        </select>
+
+        <button id="generate-btn">
+            Reveal Horoscope
+        </button>
+
+        <div id="horoscope-result">
+            Your cosmic message will appear here 🟅
+        </div>
+
+    </div>
+
+</section>
+
+  <!--Consultation section-->
+
+<section class="consult-section" id="contact">
+
+    <section id="consultation" class="consultation-section">
+
+    <h2>Book Your Consultation</h2>
+
+    <input type="text" id="user-name" placeholder="Your Name">
+    <input type="date" id="user-date">
+    <input type="time" id="user-time">
+    <select id="consult-type">
+        <option value="">Select Type</option>
+        <option>Kundli Reading</option>
+        <option>Lal Kitab Remedies</option>
+        <option>Career Guidance</option>
+    </select>
+
+    <button id="book-btn">Book Consultation</button>
+
+    <div id="booking-message"></div>
+
+</section>
+</section>
+
+<!--Client reviews-->
+
+<section class="testimonials-section">
+
+    <h2 class="section-title">
+        Client Experiences
+    </h2>
+
+    <div class="testimonial-container">
+
+        <!-- Testimonial 1 -->
+
+        <div class="testimonial-card">
+
+            <p>
+                “The Lal Kitab remedies were surprisingly accurate.
+                I felt positive changes within weeks.”
+            </p>
+
+            <h3>
+                — Priya Sharma
+            </h3>
+
+        </div>
+
+        <!-- Testimonial 2 -->
+
+        <div class="testimonial-card">
+
+            <p>
+                “AstroSwami provided deep insights about my career
+                and relationships. Truly professional guidance.”
+            </p>
+
+            <h3>
+                — Rahul Mehta
+            </h3>
+
+        </div>
+
+        <!-- Testimonial 3 -->
+
+        <div class="testimonial-card">
+
+            <p>
+                “The consultation experience felt peaceful,
+                authentic, and spiritually uplifting.”
+            </p>
+
+            <h3>
+                — Ananya Verma
+            </h3>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer class="footer">
+
+    <div class="footer-content">
+
+        <h2>AstroSwami</h2>
+
+        <p>
+            Discover the wisdom of the universe through
+            astrology, tarot, and cosmic guidance.
+        </p>
+
+        <div class="footer-links">
+
+            <a href="#">Home</a>
+            <a href="#">Horoscope</a>
+            <a href="#">Lal Kitab</a>
+            <a href="#">Contact</a>
+
+        </div>
+
+        <div class="socials">
+
+            <span>✦</span>
+            <span>☾</span>
+            <span>☼</span>
+
+        </div>
+
+        <p class="copyright">
+            © 2026 AstroSwami • All Rights Reserved
+        </p>
+
+    </div>
+
+</footer>
+
+<a href="https://wa.me/918800153888"
+class="whatsapp-btn"
+target="_blank">
+
+    ☏
+
+</a>
+
+<!-- Chatbot Button -->
+
+<div class="chatbot-toggle">
+
+    ✦
+
+</div>
+
+<!-- Chatbot -->
+
+<div class="chatbot">
+
+    <div class="chat-header">
+
+        AstroSwami AI
+
+    </div>
+
+    <div class="chat-body" id="chat-body">
+
+        <div class="bot-message">
+
+            Welcome seeker ✦ Ask your cosmic question.
+
+        </div>
+
+    </div>
+
+    <div class="chat-input-area">
+
+        <input
+        type="text"
+        id="chat-input"
+        placeholder="Ask the universe...">
+
+        <button id="send-btn">
+            Send
+        </button>
+
+    </div>
+
+</div>
+
+<div id="booking-popup">
+    🔮 Booking Successful!
+</div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
